@@ -8,6 +8,8 @@ import { Iemp } from 'src/pipse/pipse';
 })
 export class AppComponent {
  
+    title : string = "Lorem ashubhsm hduihe  bhjcb beejcbjicbewgeifgeif ef3 fp3ruf3f 3 fu3ouf32uf  3f"
+
 
   empArray : Array<Iemp> = [
     
