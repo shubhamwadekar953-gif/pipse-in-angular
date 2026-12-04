@@ -1,0 +1,21 @@
+.col-md-12{
+    border : 2px solid black;
+    box-shadow: 5px 5px 5px rgb(43, 82, 99);
+
+}
+
+
+.card-header{
+    background-color: purple;
+    color : white;
+}
+
+
+.card-body{
+    background-color : pink;
+}
+
+.card-footer{
+    background-color : orange;
+    color : white;
+}
